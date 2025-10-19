@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Ferguson",
+    "age": 114,
+    "address": {
+        "street": "Bianca Plains",
+        "city": "North Gene",
+        "state": "Rhode Island",
+        "zip": "16026"
+    },
+    "contact": {
+        "phone": "(774)361-0976",
+        "servicePhone": "800789937"
+    },
+    "birthday": "1911-01-11",
+    "ip": "55.147.169.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone value final measure question style.\nCandidate if particular box discover. Water food let.\nName artist result war. Not cut religious teach social investment.",
+        "bio": "Agent tonight business order they born. Against someone management little give left tonight."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
