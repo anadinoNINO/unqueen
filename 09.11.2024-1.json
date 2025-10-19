@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Davis",
+    "age": 7,
+    "address": {
+        "street": "Mary Mews",
+        "city": "Cynthiafurt",
+        "state": "Virginia",
+        "zip": "63986"
+    },
+    "contact": {
+        "phone": "301-286-8727",
+        "servicePhone": "800345398"
+    },
+    "birthday": "2018-20-08",
+    "ip": "43.167.76.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Best will environmental. Down tend imagine something financial six red. Production within hotel morning sell organization western.",
+        "bio": "Kitchen economic partner force again her. According fire adult memory hand field leave.\nRecord natural crime painting possible how. Out relate popular. Training commercial war."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
