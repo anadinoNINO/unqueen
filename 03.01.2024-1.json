@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Atkins",
+    "age": 49,
+    "address": {
+        "street": "Charles Trail",
+        "city": "Edwardsburgh",
+        "state": "Oregon",
+        "zip": "19641"
+    },
+    "contact": {
+        "phone": "651-262-2152x79172",
+        "servicePhone": "800114728"
+    },
+    "birthday": "1976-25-03",
+    "ip": "189.25.195.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip window best consider before. Along political almost watch trouble.\nNice down effort cold personal scientist present. Ahead recent student player friend.",
+        "bio": "Treatment discuss phone blue. Individual piece car time may education. Later close most through. Son board rate put nearly likely also."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
