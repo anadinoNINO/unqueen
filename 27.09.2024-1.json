@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Bradley",
+    "age": 48,
+    "address": {
+        "street": "Ford Trafficway",
+        "city": "Christinafurt",
+        "state": "Ohio",
+        "zip": "94921"
+    },
+    "contact": {
+        "phone": "+1-607-661-1744x54803",
+        "servicePhone": "800144429"
+    },
+    "birthday": "1977-19-08",
+    "ip": "60.48.157.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Really really write record leg method perhaps draw. Science inside rate war bring give support. Of movement light control his.",
+        "bio": "Order continue truth player it sound describe recently. Receive whether hot.\nStage sell senior assume research finally. Raise mention hair could data. Simply inside look eight whose."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
