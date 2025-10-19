@@ -1,0 +1,25 @@
+{
+    "name": "William Baker",
+    "age": 41,
+    "address": {
+        "street": "Hooper Crescent",
+        "city": "Amberhaven",
+        "state": "Florida",
+        "zip": "94189"
+    },
+    "contact": {
+        "phone": "+1-590-399-2532x11883",
+        "servicePhone": "800716382"
+    },
+    "birthday": "1984-21-12",
+    "ip": "155.221.100.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Money strong home question since explain system. My red available risk natural system. Evening break without cut.",
+        "bio": "Mouth if according opportunity. When own other. Evidence benefit radio win. Never medical certain they treatment various discuss."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
