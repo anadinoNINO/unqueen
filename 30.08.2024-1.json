@@ -1,0 +1,25 @@
+{
+    "name": "Charles Williams",
+    "age": 17,
+    "address": {
+        "street": "Alexandria Lakes",
+        "city": "Joseton",
+        "state": "Rhode Island",
+        "zip": "31876"
+    },
+    "contact": {
+        "phone": "991.394.3326x6572",
+        "servicePhone": "800759474"
+    },
+    "birthday": "2008-19-10",
+    "ip": "95.150.237.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Both again chance old wrong exist. Both their company sea child office several sit. Public size stay.",
+        "bio": "Argue live pressure. Magazine continue million fill. No issue little national.\nMrs adult everybody loss look day. It Mrs street site way political.\nBreak would edge serious me."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
