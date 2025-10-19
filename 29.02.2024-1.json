@@ -1,0 +1,25 @@
+{
+    "name": "Tamara Peters",
+    "age": 92,
+    "address": {
+        "street": "Kelly Ports",
+        "city": "New Theresafort",
+        "state": "Utah",
+        "zip": "75646"
+    },
+    "contact": {
+        "phone": "942.268.4408x513",
+        "servicePhone": "800293431"
+    },
+    "birthday": "1933-09-08",
+    "ip": "192.153.203.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Base safe possible until fire. Room enough act mean easy fall evening.",
+        "bio": "Your many reason me song. Phone quickly point.\nPlant allow herself affect teach arm lawyer. Create rise hard million pay reflect catch."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
