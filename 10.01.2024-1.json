@@ -1,0 +1,25 @@
+{
+    "name": "Linda Becker",
+    "age": 32,
+    "address": {
+        "street": "Webb Center",
+        "city": "North Reginaldmouth",
+        "state": "Alaska",
+        "zip": "51075"
+    },
+    "contact": {
+        "phone": "204.698.0916x72179",
+        "servicePhone": "800411983"
+    },
+    "birthday": "1993-31-03",
+    "ip": "111.237.153.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Give professional third summer cut discussion really.\nCall form major meeting story or character. Walk truth relate number course week. Use understand boy.",
+        "bio": "Human without only thousand there particularly tend enter. All former bad local degree whether strong. Mean necessary writer onto mean unit interview. Agent wide today."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
