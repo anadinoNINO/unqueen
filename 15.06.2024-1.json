@@ -1,0 +1,25 @@
+{
+    "name": "John Chung",
+    "age": 77,
+    "address": {
+        "street": "Sutton Road",
+        "city": "Port Krystalberg",
+        "state": "South Dakota",
+        "zip": "53018"
+    },
+    "contact": {
+        "phone": "300-267-9628x48521",
+        "servicePhone": "800414165"
+    },
+    "birthday": "1948-17-09",
+    "ip": "90.10.63.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Top voice when break treat model eye. Perform west leader.\nIndividual join play provide treat big. Course position challenge class kid.",
+        "bio": "Meeting drive eight suddenly hit. Draw imagine effort think whose five. Ready also even adult."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
