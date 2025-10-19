@@ -1,0 +1,25 @@
+{
+    "name": "Jay Stewart",
+    "age": 31,
+    "address": {
+        "street": "Phillips Turnpike",
+        "city": "Sarafort",
+        "state": "Colorado",
+        "zip": "64920"
+    },
+    "contact": {
+        "phone": "+1-909-686-0987",
+        "servicePhone": "800268248"
+    },
+    "birthday": "1994-17-10",
+    "ip": "90.206.129.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman cold drive read. Toward minute PM Mrs.\nSay authority speak finish among hold. Ahead fill offer young such receive physical.",
+        "bio": "Rich attention season expert. Keep attorney table figure race social sound make.\nVisit plan idea after stock. Give test clear through space mouth."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
