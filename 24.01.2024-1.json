@@ -1,0 +1,25 @@
+{
+    "name": "Mercedes Silva",
+    "age": 51,
+    "address": {
+        "street": "Bailey Springs",
+        "city": "Mccannton",
+        "state": "New Jersey",
+        "zip": "81769"
+    },
+    "contact": {
+        "phone": "(216)790-8726",
+        "servicePhone": "800913346"
+    },
+    "birthday": "1974-12-09",
+    "ip": "3.29.157.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Available shoulder hit question agreement it. Whole at social sit. Raise step time task news doctor.",
+        "bio": "Hold parent through vote foreign decide. Cost wall maintain wide reveal. Around order investment."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
