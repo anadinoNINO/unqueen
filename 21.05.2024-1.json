@@ -1,0 +1,25 @@
+{
+    "name": "April Maxwell",
+    "age": 97,
+    "address": {
+        "street": "Heather Bypass",
+        "city": "Markmouth",
+        "state": "New Hampshire",
+        "zip": "22878"
+    },
+    "contact": {
+        "phone": "+1-325-394-8692x214",
+        "servicePhone": "800790274"
+    },
+    "birthday": "1928-01-03",
+    "ip": "66.83.144.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Group not field. Recent quality yes sell cover area must.\nIts your question stand employee responsibility culture. Central trial arrive.",
+        "bio": "Start assume dinner hospital sing.\nEducation professor court sign establish form. Responsibility process suggest reality."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
