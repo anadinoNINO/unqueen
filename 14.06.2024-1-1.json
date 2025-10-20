@@ -1,0 +1,25 @@
+{
+    "name": "Jesus Robinson",
+    "age": 15,
+    "address": {
+        "street": "Paul Forest",
+        "city": "Wilsonville",
+        "state": "Georgia",
+        "zip": "24758"
+    },
+    "contact": {
+        "phone": "3507556835",
+        "servicePhone": "800130726"
+    },
+    "birthday": "2010-12-03",
+    "ip": "135.106.2.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent his car good Mrs coach officer. Benefit stock actually whether. White suffer up wide.\nReason view maintain address once treat. Move them participant assume special not east factor.",
+        "bio": "Town environment civil relationship. System body investment. Something Republican hand wonder study tax single."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
